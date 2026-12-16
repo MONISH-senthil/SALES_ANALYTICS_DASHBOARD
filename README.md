@@ -2,7 +2,7 @@
 Interactive Sales Analytics Dashboard using POWER BI
 # 📊 Sales Performance Analytics Dashboard (Power BI)
 
-![Sales Dashboard Preview](./dashboard_screenshot.pdf)
+![Sales Dashboard Preview](CAR DATASET.pdf)
 
 ## 📌 Project Overview
 An interactive Power BI dashboard designed to track revenue trends, regional sales performance, product profitability, and year-over-year growth. Built as part of my Data Analytics internship.
